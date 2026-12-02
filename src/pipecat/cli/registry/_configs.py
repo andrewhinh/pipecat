@@ -240,6 +240,15 @@ SERVICE_CONFIGS = {
         "        ),\n"
         "    )\n"
     ),
+    "modal_llm": (
+        "ModalLLMService(\n"
+        '    api_key=os.getenv("MODAL_PROXY_TOKEN"),\n'
+        "    settings=ModalLLMService.Settings(\n"
+        '        model=os.getenv("MODAL_MODEL"),\n'
+        '        system_instruction="You are a helpful assistant in a voice conversation. Your responses will be spoken aloud, so avoid emojis, bullet points, or other formatting that can\'t be spoken. Respond to what the user said in a creative, helpful, and brief way.",\n'
+        "    ),\n"
+        ")\n"
+    ),
     "nebius_llm": (
         "NebiusLLMService(\n"
         '        api_key=os.getenv("NEBIUS_API_KEY"),\n'
